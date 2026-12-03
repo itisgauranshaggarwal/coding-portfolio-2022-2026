@@ -356,7 +356,7 @@ def assistant():
 
                 # Command to answer questions like "what is," "who is," or "which is"
                 elif "what is" in command or "who is" in command or "which is" in command:
-                    app_id = '9UR894-XYYATKXKXX'
+                    app_id = 'YOUR_WOLFRAMALPHA_APP_ID_HERE'
                     client = wolframalpha.Client(app_id)
                     try:
                         # Determine the type of question and extract the relevant text
