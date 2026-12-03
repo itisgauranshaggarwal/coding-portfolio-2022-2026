@@ -1,0 +1,212 @@
+/* styles.css */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0; 
+    padding: 0;
+    background: #f9f9f9;
+  } 
+  
+  header {
+    background: #262b40;
+    color: #fff;
+    padding: 1em 0;
+    text-align: center;
+  }
+
+  header h1, header h2 {
+    margin: 0;
+  }
+
+  header hr{
+    size: 10%;
+  }
+  
+  main {
+    max-width: 800px;
+    margin: 2em auto;
+    padding: 1em;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow-x:initial;
+  }
+  
+  h4 {
+    border-bottom: 2px solid #333;
+  }
+  
+  form {
+    margin-bottom: 2em;
+  }
+  
+  form input, form textarea, form button {
+    width: 100%;
+    margin-bottom: 1em;
+    padding: 0.8em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  form button {
+    background: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
+  
+  form button:hover {
+    background: #555;
+  }
+  
+  #post-list {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .post {
+    background: #f4f4f4;
+    margin: 1em 0;
+    padding: 1em;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  .post h3 {
+    margin-top: 0;
+  }
+
+  .blog-post {
+    position: relative;
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+ }
+  .delete-icon {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      display: none; /* Initially hidden */
+      cursor: pointer;
+      color: red;
+  }
+  .blog-post:hover .delete-icon {
+      display: block; /* Show on hover */
+  }
+  
+  .blog-post {
+    position: relative; /* Allows positioning of the delete icon */
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.delete-icon {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    font-size: 20px; /* Adjust size as needed */
+    color: red; /* Change color as needed */
+}
+
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1000; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Prevent scrolling */
+  background-color: rgba(0, 0, 0, 0.8); /* Black w/ opacity */
+  justify-content: center; /* Center content horizontally */
+  align-items: center; /* Center content vertically */
+}
+
+.modal-content {
+  position: relative;
+  max-width: 90%; /* Limit modal width */
+  max-height: 90%; /* Limit modal height */
+}
+
+.modal-media {
+  max-width: 100%; /* Responsive width */
+  max-height: 100%; /* Responsive height */
+  display: block; /* Ensure it behaves like a block element */
+  margin: auto; /* Center the media */
+} 
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 25px;
+  color: white;
+  font-size: 35px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 1em 0;
+  background: #262b40;
+  color: #fff;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+.icon{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 36px;
+  aspect-ratio: 1 / 1;
+}
+
+a{
+  text-decoration: none;
+}
+
+.instagram:hover{
+  background: #d92bbc;
+}
+
+.youtube:hover{
+  background: #cd201f;
+}
+
+.section:hover{
+  width: 140px;
+  transition: width 300ms ease-in-out 0s, background-color 100ms linear 0s;
+}
+
+.section::after{
+  content: attr(tooltip);
+  margin-left: 10px;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  inset: 0;
+}
+
+.section{
+  background-color: #000;
+  color: #fff;
+  height: 36px;
+  width: 36px;
+  margin: 0px 7px 0px;
+  padding: 5px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  overflow: hidden;
+  box-shadow: 5px 5px 8px rgba(0,0,0,0.9);
+  transition: width 300ms ease-in-out 0s, background-color 300ms linear 200ms;
+}

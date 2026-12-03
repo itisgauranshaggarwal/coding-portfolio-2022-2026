@@ -1,0 +1,9 @@
+import these modules to make jarvis work:- 
+
+# import this in cmd
+
+---------------------------------------------------------------------------------------------------------
+
+pip install pyttsx3 speech_recognition requests bs4 datetime pyautogui time plyer os webbrowser tkinter pillow pygame pynut random pywhatkit wikipedia
+
+---------------------------------------------------------------------------------------------------------

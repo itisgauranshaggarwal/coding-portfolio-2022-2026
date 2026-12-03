@@ -1,0 +1,46 @@
+# Dependencies & Package Managers
+node_modules/
+.pnp
+.pnp.js
+.pnpm-store/
+
+# Python Caches & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Build & Framework Caches
+dist/
+build/
+out/
+.next/
+.nuxt/
+.tanstack/
+.nitro/
+.output/
+.turbo/
+.parcel-cache/
+.cache/
+coverage/
+
+# Editor & Logs
+.vscode/
+*.log
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Binaries & OS Artifacts
+*.exe
+.DS_Store
+Thumbs.db
+desktop.ini

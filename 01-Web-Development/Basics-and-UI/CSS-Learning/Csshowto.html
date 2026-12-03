@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS How to Add CSS in html | Learn Coding With Gauransh</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <h1 id="heading1">Learn Coding with Gauransh</h1><br>
+    <hr>
+    <marquee
+ style="
+ border:solid;
+ background:white;
+ color:black;"
+ direction="right">
+ <h1>How To Add/link<font color="red">CSS to HTML</font></h1> </marquee>
+ <div  id="img456"><img src="/Project 8- CSS learning/Images/csslinkhtml.png" alt="css"></div><hr>
+ <p id="popo"><u><b>When a browser reads a style sheet, it will format the HTML document according to the information in the style sheet.</b></u></p>
+ <hr>
+ <h2><b><font color="blue">3 Ways to Insert a CSS file</b></h2></font>
+ <h4>1. External CSS</h4>
+ <h4>2. Internal CSS</h4>
+ <h4>3. Inline CSS</h4>
+ <hr>
+ 
+ <h2><b><font color="blue">External CSS-</b></h2></font>
+ <h4 id="popo1"><u><b>With an external style sheet, you can change the look of an entire website by changing just one file! <br>
+
+    Each HTML page must include a reference to the external style sheet file inside the &lt;link&gt; element, inside the head section.</b></u></h4>
+ <hr>
+ <div id="div8989">
+    <h3>Example</h3>
+    <p>External styles are defined within the &lt;link&gt; element, inside the &lt;head&gt; section of an HTML page:</p>
+    <div class="w3-code notranslate htmlHigh">
+      <span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>!DOCTYPE<span class="attributecolor" style="color:red"> html</span><span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>html<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>head<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>link<span class="attributecolor" style="color:red"> rel<span class="attributevaluecolor" style="color:mediumblue">="stylesheet"</span> href<span class="attributevaluecolor" style="color:mediumblue">="mystyle.css"</span></span><span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/head<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>body<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>h1<span class="tagcolor" style="color:mediumblue">&gt;</span></span>This is a heading<span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/h1<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br>
+      <span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>p<span class="tagcolor" style="color:mediumblue">&gt;</span></span>This is a paragraph.<span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/p<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/body<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/html<span class="tagcolor" style="color:mediumblue">&gt;</span></span> </div>
+    <a target="_blank" href="https://www.w3schools.com/css/tryit.asp?filename=trycss_howto_external" class="w3-btn w3-margin-bottom"><font size="6">Try it Yourself »</font></a>
+    </div>
+    <hr>
+    <h3>An external style sheet can be written in any text editor, and must be saved with a .css extension. <br><br>
+
+ The external .css file should not contain any HTML tags.<br><br>
+
+ Here is how the "mystyle.css" file looks:</h3>
+ <img src="/Project 8- CSS learning/Images/cssfileoverview.png" alt="css file overview picture">
+ <div id="note1">
+    <p id="popopo"><strong>Note:</strong> Do not add a space between the property value (20) and the unit 
+    (px):<br>
+    Incorrect (space): <code class="w3-codespan">margin-left: 20 px;</code><br>
+    Correct (no space): <code class="w3-codespan">margin-left: 20px;</code></p>
+  </div>
+    <hr>
+
+    <h2><b><font color="blue">Internal CSS-</b></h2></font>
+    <h3>An internal style sheet may be used if one single HTML page has a unique style. <br><br>
+        The internal style is defined inside the &lt;style&gt; element, inside the head <br><br>
+     section.
+    </h3>
+
+    <div class="w3-example" id="div8989">
+            <h3>Example</h3>
+              <p>Internal styles are defined within the &lt;style&gt; element, inside the &lt;head&gt; section of an HTML page:</p>
+            <div class="w3-code notranslate htmlHigh">
+              <span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>!DOCTYPE<span class="attributecolor" style="color:red"> html</span><span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>html<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>head<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>style<span class="tagcolor" style="color:mediumblue">&gt;</span></span><span class="cssselectorcolor" style="color:brown"><br>body <span class="cssdelimitercolor" style="color:black">{</span><span class="csspropertycolor" style="color:red"><br>&nbsp; 
+              background-color<span class="csspropertyvaluecolor" style="color:mediumblue"><span class="cssdelimitercolor" style="color:black">:</span> linen<span class="cssdelimitercolor" style="color:black">;</span></span><br></span><span class="cssdelimitercolor" style="color:black">}</span><br><br>h1 <span class="cssdelimitercolor" style="color:black">{</span><span class="csspropertycolor" style="color:red"><br>&nbsp; color<span class="csspropertyvaluecolor" style="color:mediumblue"><span class="cssdelimitercolor" style="color:black">:</span> maroon<span class="cssdelimitercolor" style="color:black">;</span></span><br>&nbsp; 
+              margin-left<span class="csspropertyvaluecolor" style="color:mediumblue"><span class="cssdelimitercolor" style="color:black">:</span> 40px<span class="cssdelimitercolor" style="color:black">;</span></span><br></span><span class="cssdelimitercolor" style="color:black">}</span> <br></span><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/style<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/head<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>body<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>h1<span class="tagcolor" style="color:mediumblue">&gt;</span></span>This is a 
+              heading<span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/h1<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>p<span class="tagcolor" style="color:mediumblue">&gt;</span></span>This is a paragraph.<span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/p<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/body<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/html<span class="tagcolor" style="color:mediumblue">&gt;</span></span> </div>
+            <a target="_blank" href="https://www.w3schools.com/css/tryit.asp?filename=trycss_howto_internal" class="w3-btn w3-margin-bottom"></a>
+    </div>
+    <hr>
+
+    <h2><b><font color="blue">Inline CSS-</b></h2></font>
+    <p>An inline style may be used to apply a unique style for a single element.</p>
+    <div class="w3-example">
+        <div class="w3-example">
+            <h3>Example</h3>
+              <p>Inline styles are defined within the "style" attribute of the relevant 
+              element:</p>
+            <div class="w3-code notranslate htmlHigh" id="div8989">
+              <span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>!DOCTYPE<span class="attributecolor" style="color:red"> html</span><span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>html<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>body<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>h1<span class="attributecolor" style="color:red"> style<span class="attributevaluecolor" style="color:mediumblue">="color:blue;text-align:center;"</span></span><span class="tagcolor" style="color:mediumblue">&gt;</span></span>This 
+              is a heading<span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/h1<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>p<span class="attributecolor" style="color:red"> style<span class="attributevaluecolor" style="color:mediumblue">="color:red;"</span></span><span class="tagcolor" style="color:mediumblue">&gt;</span></span>This is a paragraph.<span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/p<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><br>
+              <span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/body<span class="tagcolor" style="color:mediumblue">&gt;</span></span><br><span class="tagnamecolor" style="color:brown"><span class="tagcolor" style="color:mediumblue">&lt;</span>/html<span class="tagcolor" style="color:mediumblue">&gt;</span></span>
+            <br>
+              <a target="_blank" href="https://www.w3schools.com/css/tryit.asp?filename=trycss_howto_inline"><font size="6">Try it Yourself »</font></a>
+            </div>
+            <div class="w3-panel w3-note">
+                <p id="tip"><strong>Tip:</strong> An inline style loses many of the advantages of a style sheet (by mixing
+              content with presentation). Use this method sparingly.</p>
+              </div><hr>
+
+
+
+              <a href="cssselectors.html" target=_blank><button style="height: 50px; width: 90px; font-size: larger;" id="button2">Previous</button></a>
+              <a href="Csshowto.html" target=_blank style="float: right!important;" id="button1">                            
+              <button style="height: 50px; width: 70px; font-size: larger;">NEXT</button>
+              </a><br>
+
+              <h1>Want to <font color="red">learn more?</font></h1>
+              <h2 id="pro">Check out our <a href="/Project 4- HTML Learning/GauranshHTML.html" target="_blank">HTML Tutorial</a></h2>
+             
+    
+    
+
+
+    
+</body>
+</html>

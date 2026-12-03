@@ -1,0 +1,18 @@
+Guess you have got this package of a chat application made by Gauransh Aggarwal, a boy from Hisar, Haryana, India, trying to make his parents proud but is not able to do so. 
+
+To make this chat app work:
+1. Download XAMPP[a local server host]: https://www.apachefriends.org/
+2. Run it and finish all the setup
+3. Go to the directory of XAMPP > htdocs, and paste all these files into it. 
+4. Then open the xampp control panel, and start the first 2 options named as: apache and my sql. 
+5. then open your webbrowser and go to: localhost/phpMyAdmin ,
+6.There go to the sql tab and type: "CREATE DATABASE CHAT" and then press
+7. in the left side navigation bar, a option called chatapp will be created, click on it. 
+8. Then go the the sql tab again but don't change the window, after clicking on chatapp, a new window with almost same options as before one will open, you don't click anything just go the sql tab at this point.
+9. paste the code written in the sql file of this project into the box. And click go
+10. Go to a new tab and write: localhost/chatapp
+11. Yay! your chat app is working. 
+
+To stop the code simple go to the xampp control panel again and click the buttons you clicked before [this time stop will be written their instead of start]
+
+Tada! your chat app is completed!

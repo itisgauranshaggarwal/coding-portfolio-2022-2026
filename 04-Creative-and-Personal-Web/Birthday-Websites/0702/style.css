@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Zeyada&display=swap');
+
+/* Prevent text selection on draggable papers */
+.paper {
+  user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-image: url("./images/main-bg.jpg");
+  background-size: 1000px;
+  background-position: center center;
+  background-repeat: repeat;
+  background-color: #fefefe; /* fallback color if image fails */
+}
+
+.paper {
+  background-image: url("./images/paper.webp");
+  background-size: 500px;
+  background-position: center center;
+  background-repeat: repeat;
+  padding: 20px 100px;
+  
+  transform: rotateZ(-5deg);
+  box-shadow: 1px 15px 20px 0px rgba(0,0,0,0.5);
+  
+  position: absolute;
+
+  /* Fallback if background image fails */
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+.paper.heart {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+.paper.image {
+  padding: 10px;
+}
+
+.paper.image p {
+  font-size: 30px;
+}
+
+/* Default image styling for all papers */
+img {
+  max-height: 200px;
+  width: 100%;
+  user-select: none;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ❤️ Fix portrait photo stretch in the “Fav people” section only */
+.paper.red img {
+  width: auto;
+  height: 100%;
+  max-height: 350px;       /* adjust if image looks too tall/short */
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+/* Heart paper image overlay */
+.paper.heart::after {
+  content: "";
+  background-image: url('https://cdn.pixabay.com/photo/2016/03/31/19/25/cartoon-1294994__340.png');
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-size: 150px;
+  background-position: center center;
+  background-repeat: no-repeat;
+  opacity: 0.6;
+}
+
+p {
+  font-family: 'Zeyada', cursive;
+  font-size: 50px;
+  color: rgb(0,0,100);
+  opacity: 0.75;
+  user-select: none;
+  filter: drop-shadow(2px 1.5px 1px rgba(0,0,105,0.9));
+}

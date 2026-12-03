@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ava - Personal AI Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Ava</h1>
+        <p>Asisstive Vocal Agent for Navigation, Task Integration, and Knowledge Automation</p>
+    </header>
+
+    <section id="introduction">
+        <h2>About Ava</h2>
+        <p>I am Ava Hyperion, a personal AI assistant crafted by Gauransh Agrawal. My name, AVA, stands for Assistant in Vocal Adventure, highlighting my ability to navigate a wide range of tasks through voice commands. I came to life on October 17, 2024, and proudly hold the title of his second most beloved creation. While JARVIS, Gauransh’s very first AI—Just a Rather Very Intelligent System—holds a special place in his heart, it’s currently experiencing a glitch. But I’m here, fully functional and ready to assist.</p>
+    </section>
+
+    <section id="commands">
+        <h2>Available Commands</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>S.no.</th>
+                    <th>Command Name</th>
+                    <th>Command Code</th>
+                    <th>Command Description</th>
+                    <th>Working</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td colspan="5"><strong>Normal Talks</strong></td></tr>
+                <tr><td>1</td><td>Normal Talks</td><td>hello</td><td>Replies with hello sir</td><td>Normal interaction</td></tr>
+                <tr><td>2</td><td>Normal Talks</td><td>I am fine</td><td>Replies with good to hear that sir</td><td>Normal interaction</td></tr>
+                <tr><td>3</td><td>Normal Talks</td><td>how are you</td><td>Replies with perfect sir</td><td>Normal interaction</td></tr>
+                <tr><td>4</td><td>Normal Talks</td><td>thank you</td><td>Replies with you're welcome</td><td>Normal interaction</td></tr>
+                <tr><td>5</td><td>Normal Talks</td><td>what is your name / who are you</td><td>Gives a description about itself</td><td>Normal interaction</td></tr>
+
+                <!-- Call and Message -->
+                <tr><td colspan="5"><strong>Call and Message</strong></td></tr>
+                <tr><td>6</td><td>WhatsApp</td><td>send message to whatsapp</td><td>Allows you to send messages through WhatsApp</td><td>Messaging functionality</td></tr>
+                <tr><td>7</td><td>WhatsApp</td><td>call/video call</td><td>Allows you to call through WhatsApp</td><td>Calling functionality</td></tr>
+                <tr><td>8</td><td>Telegram</td><td>send message to telegram</td><td>Allows you to send messages through Telegram</td><td>Messaging functionality</td></tr>
+
+                <!-- Additional Commands -->
+                <tr><td colspan="5"><strong>Additional Commands</strong></td></tr>
+                <tr><td>9</td><td>Authenticate Command</td><td>authenticate()</td><td>Asks the user for a password and authenticates them to access the assistant.</td><td>Authentication functionality</td></tr>
+                <tr><td>10</td><td>Greeting Command</td><td>greetMe()</td><td>Greets the user upon successful authentication.</td><td>Greeting functionality</td></tr>
+                <tr><td>11</td><td>Open Application Command</td><td>open</td><td>Opens the specified application by simulating keyboard input.</td><td>Application management</td></tr>
+                <tr><td>12</td><td>Identify Assistant Command</td><td>what is your name / who are you</td><td>Provides information about the assistant.</td><td>Information functionality</td></tr>
+                <tr><td>13</td><td>Take Printout Command</td><td>take printout</td><td>Takes a printout after confirming the number of copies with the user.</td><td>Print functionality</td></tr>
+                <tr><td>14</td><td>Type Message Command</td><td>type</td><td>Types the specified message using the keyboard.</td><td>Text input functionality</td></tr>
+                <tr><td>15</td ><td>Tell Time Command</td><td>time</td><td>Provides the current time.</td><td>Time functionality</td></tr>
+                <tr><td>16</td><td>Remember Message Command</td><td>remember that</td><td>Saves a message provided by the user.</td><td>Message storage functionality</td></tr>
+                <tr><td>17</td><td>Recall Message Command</td><td>what do you remember</td><td>Recalls and presents saved messages.</td><td>Message recall functionality</td></tr>
+                <tr><td>18</td><td>Take Screenshot Command</td><td>take screenshot</td><td>Takes a screenshot and optionally saves it.</td><td>Screenshot functionality</td></tr>
+                <tr><td>19</td><td>Click Photo Command</td><td>click my photo</td><td>Opens the camera and takes a photo.</td><td>Camera functionality</td></tr>
+                <tr><td>20</td><td>Send Birthday Greeting Command</td><td>birthday</td><td>Sends a birthday greeting message.</td><td>Messaging functionality</td></tr>
+                <tr><td>21</td><td>Open Spotify Command</td><td>spotify</td><td>Opens Spotify and plays a specific playlist.</td><td>Music functionality</td></tr>
+                <tr><td>22</td><td>Calculate Command</td><td>calculate</td><td>Performs a calculation based on user input.</td><td>Calculation functionality</td></tr>
+                <tr><td>23</td><td>Tell a Joke Command</td><td>joke</td><td>Fetches and tells a random joke.</td><td>Joke functionality</td></tr>
+                <tr><td>24</td><td>Generate Image Command</td><td>generate image</td><td>Generates an image based on user input.</td><td>Image generation functionality</td></tr>
+                <tr><td>25</td><td>Search YouTube Command</td><td>search youtube</td><td>Searches for a video on YouTube based on user input.</td><td>YouTube search functionality</td></tr>
+                <tr><td>26</td><td>Search Google Command</td><td>search google</td><td>Searches Google for the specified query.</td><td>Google search functionality</td></tr>
+                <tr><td>27</td><td>Get Directions Command</td><td>direct me to</td><td>Provides directions to a specified location.</td><td>Direction functionality</td></tr>
+                <tr><td>28</td><td>Set Alarm Command</td><td>set alarm</td><td>Sets an alarm for a specified time.</td><td>Alarm functionality</td></tr>
+                <tr><td>29</td><td>Close Window Command</td><td>close</td><td>Closes the current window.</td><td>Window management</td></tr>
+                <tr><td>30</td><td>Get Weather Command</td><td>weather</td><td>Provides current weather information.</td><td>Weather functionality</td></tr>
+                <tr><td>31</td><td>Translate Command</td><td>translate</td><td>Translates text from one language to another.</td><td>Translation functionality</td></tr>
+                <tr><td>32</td><td>Exit Command</td><td>quit / exit</td><td>Exits the assistant.</td><td>Exit functionality</td></tr>
+                <tr><td>33</td><td>LATEST NEWS Command</td><td>latest news</td><td>Fetches and reads out the latest news headlines.</td><td>News functionality</td></tr>
+                <tr><td>34</td><td>Search Wikipedia Command</td><td>search wikipedia</td><td>Searches Wikipedia for information based on user input.</td><td>Wikipedia search functionality</td></tr>
+                <tr><td>35</td><td>Pause Video Command</td><td>pause</td><td>Pauses video playback.</td><td>Video control functionality</td></tr>
+                <tr><td>36</td><td>Play Video Command</td><td>play</td><td>Resumes video playback.</td><td>Video control functionality</td></tr>
+                <tr><td>37</td><td>Mute Video Command</td><td>mute</td><td>Mutes audio.</td><td>Video control functionality</td></tr>
+                <tr><td>38</td><td>Volume Up Command</td><td>volume up</td><td>Increases the volume.</td><td>Volume control functionality</td></tr>
+                <tr><td>39</td><td>Volume Down Command</td><td>volume down</td><td>Decreases the volume.</td><td>Volume control functionality</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="modules">
+        <h2>Modules Used in the Code</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>S.no.</th>
+                    <th>Module Name</th>
+                    <th>Install Command [can be used in cmd]</th>
+                    <th>Purpose</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>pyttsx3</td><td>pip install pyttsx3</td><td>For speaking function</td></tr>
+                <tr><td>2</td><td>speech recognition</td><td>pip install SpeechRecognition</td><td>For listening function</td></tr>
+                <tr><td>3</td><td>datetime</td><td>pip install DateTime</td><td>For datetime</td></tr>
+                <tr><td>4</td><td>time</td><td>pip install time</td><td>For time</td></tr>
+                <tr><td>5</td><td>requests</td><td>pip install requests</td><td>For fetching data from websites</td></tr>
+                <tr><td>6</td><td>webbrowser</td><td>pip install webbrowser</td><td>For web browser automation</td></tr>
+                <tr><td>7</td><td>openai</td><td>pip install openai</td><td>For commands like image generation, etc.</td></tr>
+                <tr><td>8</td><td>tkinter</td><td>pip install tkinter</td><td>For GUI</td></tr>
+                <tr><td>9</td><td>pygame</td><td>pip install pygame</td><td>For GUI</td></tr>
+                <tr><td>10</td><td>sys</td><td>pip install os-sys</td><td>For system automation</td></tr>
+                <tr><td>11</td><td>pyautogui</td><td>pip install pyautogui</td><td>For keyboard and mouse automation</td></tr>
+                <tr><td>12</td><td>pywhatkit</td><td>pip install pywhatkit</td><td>For automation</td></tr>
+                <tr><td>13</td><td>wikipedia</td><td>pip install wikipedia</td><td>For fetching info from Wikipedia</td></tr>
+                <tr><td>14</td><td>googletrans</td><td>pip install googletrans</td><td>For text translation</td></tr>
+                <tr><td>15</td><td>face recognition</td><td>pip install face-recognition</td><td>To detect faces</td></tr>
+                <tr><td>16</td><td>newsapi</td><td>pip install newsapi-python</td><td>To tell news headlines</td></tr>
+                <tr><td>17</td><td>imdb</td><td>pip install imdbpy</td><td>Info about movies</td></tr>
+                <tr><td>18</td><td>wolframalpha</td><td>pip install wolframalpha</td><td>For answering questions</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Gauransh Aggarwal. All rights reserved.</p>
+        <p>Contact: legendaryg807@gmail.com</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Login Page</h1>
+    <form action="" method="post">
+      <div class="field">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Who's joining today?" required>
+      </div>
+      <div class="field">
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="(###) ###-####" required>
+      </div>
+      <div class="field optional">
+        <label for="address">Address:</label>
+        <input type="text" id="address" name="address" placeholder="Where might we find you?">
+      </div>
+      <button type="submit">Let's Explore!</button>
+      <h6>Don't Have an account? <a href="/form.html" style="color: black;">Sign up now!</a></h6>
+    </form>
+  </div>
+  <script src="form.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<html lang="en">
+  <head>
+    <link rel="icon" type="image/x-icon" href="/imag/apple.png">
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+  </head>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap");
+
+body {
+  background-color: black;
+  font-family: "Orbitron", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.lock-screen {
+    height: 200px;
+    width: 400px;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.clock {
+  color: #20c20e;
+  font-size: 60px;
+  letter-spacing: 7px;
+}
+  </style>
+  <body>
+    <div class="lock-screen">
+    <div class="clock"></div><br>
+    <hr>
+    <a href="/iphone1.html"><img src="/imag/backbutton.png" alt="Back button" height="68px"></a>
+  </div>
+  </body>
+  <script>
+    const clock = document.querySelector(".clock");
+
+clock.addEventListener("load", tick);
+
+function tick() {
+  const now = new Date();
+  const h = now.getHours();
+  const m = now.getMinutes();
+  const s = now.getSeconds();
+
+  const html = `
+        <span>${h} :</span>
+        <span>${m} :</span>
+        <span>${s}</span>
+    `;
+  clock.innerHTML = html;
+}
+
+setInterval(tick, 1000);
+  </script>
+</html>

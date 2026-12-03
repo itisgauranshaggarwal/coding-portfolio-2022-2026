@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Soul Notes</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="Addons/icon.png" type="image/x-icon">
+</head>
+
+<body>
+  <header>
+    <h1>Soul Notes</h1>
+    <h4>Write. Save. Revisit. Repeat.</h4>
+  </header>
+
+  <main class="card">
+    <h2>Make A New Post</h2>
+    <form id="postForm">
+      <input id="Title" placeholder="What's on your mind today?" maxlength="50" required />
+      <input id="description" placeholder="Explain it a little please... ;)" required />
+      <input id="fileUpload" type="file" accept="image/*,video/*" />
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </main>
+
+  <main class="card">
+    <h2>Saved Blogs</h2>
+    <div id="blogs" class="posts-list"></div>
+  </main>
+
+  <!-- Modal for displaying images/videos -->
+  <div id="mediaModal" class="modal" role="dialog" aria-hidden="true" aria-label="Media preview">
+    <button class="close" id="modalClose" aria-label="Close media preview">&times;</button>
+
+    <div class="modal-content">
+      <img id="modalImage" class="modal-media" alt="Preview" style="display:none;">
+      <video id="modalVideo" class="modal-media" controls style="display:none;"></video>
+
+      <!-- Custom Video Controls -->
+      <div id="videoControls" class="video-controls" style="display:none;">
+        <input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="1">
+        <select id="playbackSelect">
+          <option value="0.5">0.5x</option>
+          <option value="0.75">0.75x</option>
+          <option value="1" selected>1x</option>
+          <option value="1.25">1.25x</option>
+          <option value="1.5">1.5x</option>
+          <option value="2">2x</option>
+        </select>
+        <button id="fullscreenBtn">⛶</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Made with 💖 By Gauransh Aggarwal.</p>
+    <p>&copy; 2025 Soul Notes. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

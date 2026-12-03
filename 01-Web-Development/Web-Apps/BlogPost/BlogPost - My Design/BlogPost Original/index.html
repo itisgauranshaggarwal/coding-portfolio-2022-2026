@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gauransh's Blog Page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="icon" type="image/x-icon" href="/Addons/icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+</head>
+<body> 
+    <header>
+        <h1>Gauransh - Blog Posts</h1>
+        <h4>Let 's write about something interesting!</h4>
+    </header>
+    <hr style="width: 100%; border-width: 5px; border-color: dimgray;">
+
+    <main>
+        <h2>Make New Blog Post</h2>
+        <form onsubmit="submitBlogPost(event)">
+            <label for="Title">Enter Title:</label>
+            <input placeholder="What is the blog About???" id="Title" type="text" maxlength="50" required>
+            <label for="description">Enter Description:</label>
+            <input placeholder="Explain it a little please... ;)" type="text" id="description" required>
+            <label for="fileUpload">Upload Image/Video (optional):</label>
+            <input type="file" id="fileUpload" accept="image/*,video/*" placeholder="Have any pics or vids???">
+            <button type="submit" style="width: 30%; align-items: center;">Submit form</button>
+        </form>
+    </main>
+    <hr style="width: 100%; border-width: 5px; border-color: dimgray;">
+    <main>
+        <h2>Saved Blogs</h2>
+        <hr>
+    </main>
+    <main id="blogs">
+        
+    </main>
+
+    <!-- Modal for displaying images/videos -->
+    <div id="mediaModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <div class="modal-content">
+            <img id="modalImage" class="modal-media" style="display:none;">
+            <video id="modalVideo" class="modal-media" controls style="display:none;"></video>
+        </div>
+    </div>
+    <footer>
+        <p>Click <a href="mailto:legendaryg807@gmail.com" style="color: white;">here</a> to contact us.</p>
+        <p>&copy; 2024 Gauransh's Blog Page. All rights reserved.</p>
+        <a href="https://www.instagram.com/gauranshcreatingchaos" target="_blank">
+            <div class="section instagram" tooltip="Instagram">
+                <div class="icon">
+                    <i class="fab fa-instagram fa-lg"></i>
+                </div>
+            </div>
+        </a>
+        <a href="https://www.youtube.com/@GauranshCreatingChaos" target="_blank">
+            <div class="section youtube" tooltip="Youtube">
+                <div class="icon">
+                    <i class="fab fa-youtube fa-lg"></i>
+                </div>
+            </div>
+        </a>
+    </footer>
+</body>
+</html>

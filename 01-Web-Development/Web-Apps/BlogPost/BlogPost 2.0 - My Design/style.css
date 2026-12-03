@@ -1,0 +1,196 @@
+/* style.css - playful blue theme */
+
+/* Reset-ish */
+* { box-sizing: border-box; }
+html,body { height: 100%; margin: 0; padding: 0; }
+
+/* Page background */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg,#bfe9ff 0%,#e9f9ff 100%);
+  color: #0a2b3a;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x: hidden;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 36px 16px;
+  color: #fff;
+  background: linear-gradient(135deg,#4bb8ff,#0099e6);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  border-radius: 0 0 18px 18px;
+}
+header h1 { margin: 0; font-size: 2.6rem; letter-spacing: 1.5px; }
+header h4 { margin: 8px 0 0; font-weight: 300; opacity: .95; }
+
+/* Card layout */
+.card {
+  width: 92%;
+  max-width: 920px;
+  margin: 26px auto;
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(3,33,50,0.06);
+}
+
+/* Form controls */
+form input,
+form input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  margin-top: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(3,33,50,0.08);
+  background: linear-gradient(180deg,#f6fdff,#eefaff);
+  font-size: 1rem;
+  transition: box-shadow .22s ease, transform .12s ease;
+}
+form input:focus {
+  outline: none;
+  box-shadow: 0 8px 22px rgba(0,153,230,0.18);
+  transform: translateY(-2px);
+}
+
+/* Buttons */
+.btn {
+  margin-top: 14px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  background: linear-gradient(180deg,#aee9ff,#4bb8ff);
+  color: #003247;
+  box-shadow: 0 8px 18px rgba(75,184,255,0.25);
+  transition: transform .14s ease, box-shadow .14s ease;
+}
+.btn:hover { transform: translateY(-4px); box-shadow: 0 14px 28px rgba(75,184,255,0.22); }
+
+/* Posts */
+.posts-list { margin-top: 12px; display: grid; gap: 12px; }
+.blog-post {
+  background: linear-gradient(180deg,#fbffff,#f0fbff);
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(3,33,50,0.04);
+  box-shadow: 0 6px 18px rgba(3,33,50,0.03);
+  position: relative;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.blog-post:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(3,33,50,0.06); }
+.blog-post h3 { margin: 0 0 6px 0; }
+.blog-post p { margin: 6px 0; color: #234b57; }
+
+/* delete icon */
+.delete-icon {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 18px;
+  color: #ff4d4d;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity .18s ease, transform .18s ease;
+}
+.blog-post:hover .delete-icon { opacity: 1; transform: translateY(-2px); }
+
+/* Media icon */
+.blog-post span.media-icon {
+  margin-left: 8px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 18px;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.78);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 20px;
+}
+.modal.open {
+  display: flex;
+}
+.modal-content {
+  max-width: 92%;
+  max-height: 92%;
+  position: relative;
+  border-radius: 12px;
+}
+.modal-media {
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+/* Close button */
+.close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 34px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 6px 10px;
+}
+
+/* Video controls */
+.video-controls {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: rgba(255,255,255,0.15);
+  padding: 10px;
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+}
+
+.video-controls input[type="range"] {
+  flex: 1;
+}
+
+.video-controls select,
+.video-controls button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.25);
+  color: white;
+  font-weight: 600;
+}
+
+.video-controls button:hover,
+.video-controls select:hover {
+  background: rgba(255,255,255,0.45);
+}
+
+/* Footer */
+footer {
+  background: #0099e6;
+  text-align: center;
+  padding: 28px 12px;
+  margin-top: 38px;
+  color: white;
+  border-radius: 18px 18px 0 0;
+}
+
+@media (max-width:600px) {
+  header h1 { font-size: 1.8rem; }
+  .modal-media { max-height: 80vh; }
+}

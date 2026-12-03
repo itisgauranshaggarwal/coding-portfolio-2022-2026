@@ -1,0 +1,10 @@
+.box1{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 50vh;
+    padding: -1000px;
+    background-color: aqua;
+
+}

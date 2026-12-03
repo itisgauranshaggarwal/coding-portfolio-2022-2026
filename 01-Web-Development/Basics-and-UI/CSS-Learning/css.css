@@ -1,0 +1,88 @@
+#heading1{
+    align-items: center;
+    justify-content: center;
+    color: red;
+    text-align: center;
+    padding: 2px;
+    border: 5px solid black;
+    border-radius: 10%;
+    background-color: yellow;
+}
+.span1{
+    background-color: #D9EEE1;
+    font-weight: 500px;
+}
+#button2{
+    background-color: rgb(53, 238, 255);
+}
+#button1{
+    background-color: rgb(255, 0, 0);
+}
+/*All Chapters Colored css.html homepage one*/
+#spanch1{
+    background-color: rgb(255, 59, 59);
+    border-radius: 20%;
+    font-style: italic;
+    color: white;
+}
+#spanch2{
+    background-color: rgb(255, 145, 77);
+    border-radius: 20%;
+    font-style: italic;
+    color: rgb(255, 255, 255);
+}
+#spanch3{
+    background-color: rgb(255, 234, 127);
+    border-radius: 20%;
+    font-style: italic;
+    color: rgb(208, 202, 202);
+}
+#spanch4{
+    background-color: rgb(172, 255, 127);
+    border-radius: 20%;
+    font-style: italic;
+    color: white;
+}
+#spanch5{
+    background-color: rgb(127, 238, 255);
+    border-radius: 20%;
+    font-style: italic;
+    color: white;
+}
+#spanch6{
+    background-color: rgb(155, 127, 255);
+    border-radius: 20%;
+    font-style: italic;
+    color: white;
+}
+#spanch7{
+    background-color: rgb(246, 127, 255);
+    border-radius: 20%;
+    font-style: italic;
+    color: white;
+}
+
+#img456{
+    display: flex;
+    justify-content: center;
+}
+#popo{
+    display: flex;
+    justify-content: center;
+}
+#note1{
+    background-color: rgb(250, 139, 139);
+    padding-left: 15px;
+}
+
+#div8989{
+    border: 3px solid black;
+}
+#popopo{
+    font-size: 23px;
+    padding: 10px;
+}
+#tip{
+    background-color: rgb(241, 241, 13);
+    padding: 20px;
+}

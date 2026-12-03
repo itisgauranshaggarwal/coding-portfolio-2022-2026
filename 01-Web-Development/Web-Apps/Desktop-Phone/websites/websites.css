@@ -1,0 +1,24 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+#img2{
+    height: 120px;
+    border-radius: 15px;
+    padding: 10px;
+    float: left;
+}
+
+p a{
+    color: white;
+}
+
+#phonecal{
+    color: black;
+    background-color: aqua;
+    padding: 10px;
+    border-radius: 15px;
+    padding-top: 10px;
+    font-size: 70px;
+}
